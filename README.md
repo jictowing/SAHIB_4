@@ -21,7 +21,7 @@ Ready-to-upload static website for **sahibtruckandtrailerrepair.com**.
 6. At your domain registrar, point the domain to GitHub Pages using GitHub's current custom-domain DNS instructions. DNS changes can take time to propagate.
 
 ## Contact information used
-- Unit # 3–6 Don Valley Parkway, Winnipeg, MB R2C 2Z2
+- 125 Transport Rd, Sunnyside, MB R2C 2Z2
 - Cell: 204-996-7611
 - Roadside: 431-276-7611
 - Email: info.sahibtruck@gmail.com
